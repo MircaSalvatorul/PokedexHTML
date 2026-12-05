@@ -1,6 +1,6 @@
 # Front door from Lab 3: nginx terminates TLS in front of OpenSearch Dashboards.
 # Pinned by tag and digest, so the build never floats.
-FROM nginx:stable-alpine-slim@sha256:8c950211a641ec5b23f265450517001f6bcca533666120ebe36cb4cff3d00a55
+FROM nginx:stable-alpine-slim@sha256:e9eaa7298465eab06d618c51556fdcf3fb5061f9ff40bd28ee898fbd7ee7f900
 
 # Apply available Alpine security patches (fixes CVE-2026-86144 in libxml2)
 RUN apk upgrade --no-cache
